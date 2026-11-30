@@ -19,9 +19,6 @@ $RECYCLE.BIN/
 *.swo
 *.sublime-workspace
 
-# --- Claude Code local settings ---
-.claude/settings.local.json
-
 # --- Node / web tooling (for when the app gets a build step) ---
 node_modules/
 dist/
