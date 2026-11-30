@@ -4,7 +4,9 @@
 
 GaitCheck is an app for horse owners that uses AI to detect lameness early, before the human eye can see it. You film your horse trotting for 30 seconds once a week. The app learns that horse's own movement baseline and alerts you when something changes.
 
-The project started in the START Vienna Sprint and is currently at the prototype and pitch stage, working towards Demo Day.
+**Website and live demo: [gaitcheck.eu](https://www.gaitcheck.eu)**
+
+GaitCheck won **1st place at the START Vienna Sprint 2026**, ahead of seven other teams, judged by a jury of venture capital investors. The project is at the prototype stage: the website and the interactive demo are live, and the gait analysis in the demo is simulated.
 
 ## The problem
 
@@ -18,9 +20,9 @@ Our case study is **Blume**, who has a tendon injury in her left hind leg. She h
 
 | Step | What happens |
 |------|--------------|
-| **01 Film** | Once a week, film a 30-second trot in hand, away from the phone and back. You only need a phone: no sensors or extra equipment. |
-| **02 Learn** | The AI tracks key points on the horse, analyses symmetry for each leg and builds a personal baseline. Almost no horse moves perfectly symmetrically, so the app compares each horse to itself. |
-| **03 Act** | When a leg moves outside its usual range, you get an alert. You can film again the next day to double-check, or send the movement history to your vet with one tap. |
+| **1 Film** | Once a week, film a 30-second trot in hand, away from the phone and back. You only need a phone: no sensors or extra equipment. |
+| **2 Learn** | The AI tracks key points on the horse, analyses symmetry for each leg and builds a personal baseline. Almost no horse moves perfectly symmetrically, so the app compares each horse to itself. |
+| **3 Act** | When a leg moves outside its usual range, you get an alert. You can film again the next day to double-check, or send the movement history to your vet with one tap. |
 
 The same data answers the rehab question: *is she back in her normal range and ready to train again?*
 
@@ -34,12 +36,9 @@ The same data answers the rehab question: *is she back in her normal range and r
 
 | Path | Description |
 |------|-------------|
-| `index.html`, `site/` | **Website**: landing page with the live demo embedded in a phone frame (served at the GitHub Pages root) |
+| `index.html`, `site/` | **Website**: the landing page at [gaitcheck.eu](https://www.gaitcheck.eu), with the live demo embedded in a phone frame |
 | `app/` | **Interactive demo web app** (see below) |
-| `website/index.html` | Earlier clickable prototype as a single standalone HTML page |
-| `mockp/GaitCheck – App Mockup.html` / `.pdf` | Full app mockup |
-| `mockp/GaitCheck – App Mockup-png/` | Mockup screens: Today, Record, Analysing, Result, Change detected, Send to vet, History, Baseline learning, Ready to train, Stable view |
-| `Infos/`, `Horse&Lameness Briefing.pdf` | Internal team documents: pitch slides, script, team overview and the Q&A briefing. Kept locally and not pushed (see `.gitignore`) |
+| `STYLE.md` | Style guide for the website: colours, type, spacing, images, voice |
 
 ## Demo web app (`app/`)
 
@@ -73,7 +72,7 @@ python -m http.server 5173 --directory app
 
 Then open http://localhost:5173. Opening `app/index.html` directly from disk also works, but offline mode and "install" need http(s) or localhost.
 
-On GitHub Pages (or any static host) the app can be installed on a phone ("Add to Home Screen") and keeps working **offline** once it has been opened, so the demo doesn't depend on Wi-Fi at the venue. After changing files, bump `VERSION` in `app/sw.js`.
+On any static host the app can be installed on a phone ("Add to Home Screen") and keeps working **offline** once it has been opened, so the demo doesn't depend on Wi-Fi at the venue. After changing files, bump `VERSION` in `app/sw.js`.
 
 > The gait analysis in the demo is **simulated**. Values are generated around each horse's own range, or as a hind-left drop when the presenter picks it.
 
@@ -88,12 +87,12 @@ On GitHub Pages (or any static host) the app can be installed on a phone ("Add t
 | Maya | Sales and customer contact |
 | Florian | App & IT |
 
-## Roadmap to Demo Day
+## Status and next steps
 
-- [ ] Pitch slides
-- [ ] Pitch script
-- [ ] Q&A preparation and horse briefing
-- [ ] Clickable prototype
+- [x] Interactive demo and website
+- [x] Pitch at the START Vienna Sprint Demo Day (1st place)
+- [ ] Train the tracking on our own trot videos
+- [ ] Validate the symmetry scores together with vets
 
 ## Disclaimer
 

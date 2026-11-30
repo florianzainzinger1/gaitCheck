@@ -70,3 +70,7 @@ Horse&Lameness Briefing.pdf
 
 # The short tracking clip on the website is the one video that belongs in the repo.
 !app/assets/*.mp4
+
+# Early mockups and the first single-page prototype stay local.
+mockp/
+website/
